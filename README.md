@@ -32,6 +32,8 @@ The main objective of this project is to transform raw sales data into meaningfu
 6. Developed interactive dashboards using Excel, Power BI, and Tableau.
 7. Analyzed sales trends, customer performance, and product insights.
 
+<img width="754" height="546" alt="WhatsApp Image 2026-12-01 at 2 13 30 PM" src="https://github.com/user-attachments/assets/c99df760-1d6b-47bf-9e77-1fe73ba23a98" />
+
 ## 📈 Key Performance Indicators (KPIs)
 
 - Total Sales
